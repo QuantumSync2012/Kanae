@@ -1,7 +1,7 @@
 # なぜこの体系が必要か（第0章・第1章）
 
 **Kanae（鼎）／調和的主観主義（Harmonious Subjectivism）v0.0.1**
-**Author**: Neo
+**Author**: 編（Amu）
 **Published by**: QuantumSync
 
 ---

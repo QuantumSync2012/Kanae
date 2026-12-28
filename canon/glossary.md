@@ -1,7 +1,7 @@
 # 用語集（Glossary）— Kanae（鼎）／調和的主観主義 v0.0.1
 
 版宣言: 本書はKanae（鼎）／調和的主観主義 v0.0.1 の用語集である。
-Author: Neo / Published by QuantumSync
+Author: 編（Amu） / Published by QuantumSync
 
 ---
 

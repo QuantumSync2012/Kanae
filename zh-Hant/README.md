@@ -1,6 +1,6 @@
 # 調和的主觀主義（Harmonious Subjectivism）— 概念體系 v0.1.1
 
-**Author**: Neo
+**Author**: 編（Amu）
 **Published by**: QuantumSync
 **日期**: 2026-07-19（v0.1.1 公開）
 **版本方針**: 不使用「測試版」「草稿」之類的標示。版本僅以版本號表示。定義可能因日後的檢證而更新。過往版本不予刪除，作為歷史保存。

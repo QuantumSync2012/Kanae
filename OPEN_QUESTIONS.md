@@ -1,7 +1,7 @@
 # 未決課題と解決の記録 — Kanae（鼎）／調和的主観主義 v0.0.1
 
 版: v0.0.1
-Author: Neo / Published by QuantumSync
+Author: 編（Amu） / Published by QuantumSync
 
 ---
 

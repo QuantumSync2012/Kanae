@@ -1,6 +1,6 @@
 # 十箇条（普及版）— Kanae（鼎）／調和的主観主義 v0.0.1
 
-Author: Neo / Published by QuantumSync
+Author: 編（Amu） / Published by QuantumSync
 
 ※これは紹介用の普及版である。正本（公理系）は[原理と定理](../canon/principles.md)。内容は同一で、解像度だけが異なる。確度ラベルは正本に完備し、本版では要所にのみ付す。
 

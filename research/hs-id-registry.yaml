@@ -22,14 +22,14 @@ namespaces_reserved_existing:
     new_issuance_authority: this registry; maintained by repository maintainers and checked by scripts/validate_structure.rb
 
 pilot_selection:
-  status: neo_approved_schema_pilot
+  status: amu_approved_schema_pilot
   scope: schema_validation_only
   not_a_priority_ranking: true                 # 重要概念上位10件ではない
   not_full_v1_scope: true                      # 公開版の全収録範囲ではない
   proposed_active_ids: [HS-C-0001, HS-C-0002, HS-C-0003, HS-C-0004, HS-C-0005, HS-C-0006, HS-C-0007, HS-C-0008, HS-C-0009, HS-C-0011]
   excluded_from_pilot: [HS-C-0010, HS-C-0012]  # retired tombstone（自由意志・批判的思考）はpilot集合に含めない
   decision_ref:
-    receipt_type: neo_decision_receipt
+    receipt_type: amu_decision_receipt
     receipt_id: NDR-HS-20260814-002
     subject: active 10概念pilotのscope境界
     sha256: b4e1c17e45d406ae882f696661d00bc472711720f5419e0d62f7bcb2995dbd88
@@ -112,7 +112,7 @@ entries:
     supersedes: HS-C-0010
     supersede_type: S
     decision_ref:
-      receipt_type: neo_decision_receipt
+      receipt_type: amu_decision_receipt
       subject: 自由意志から自在への概念遷移
       sha256: e856f3bc81f48b13a03453e0634a4752ef3ebbcf1f2676a94a446825ad8cb639
     created: 2026-08-14
@@ -126,7 +126,7 @@ entries:
     usage_constraint: current canon・公開Q&A・core RAGで現行定義として無注記使用しない。使用時はretiredと後継を明示
     last_revision: 1
     decision_ref:
-      receipt_type: neo_decision_receipt
+      receipt_type: amu_decision_receipt
       subject: 自由意志から自在への概念遷移
       sha256: e856f3bc81f48b13a03453e0634a4752ef3ebbcf1f2676a94a446825ad8cb639
     created: 2026-08-14
@@ -140,7 +140,7 @@ entries:
     supersedes: HS-C-0012
     supersede_type: S
     decision_ref:
-      receipt_type: neo_decision_receipt
+      receipt_type: amu_decision_receipt
       receipt_id: NDR-HS-20260814-002
       subject: 批判的思考から吟味への概念遷移
       sha256: b4e1c17e45d406ae882f696661d00bc472711720f5419e0d62f7bcb2995dbd88
@@ -155,7 +155,7 @@ entries:
     usage_constraint: HS現行体系語として無注記使用しない。一般語・引用・思想比較での使用は可。使用時はretiredと後継（吟味）を明示
     last_revision: 1
     decision_ref:
-      receipt_type: neo_decision_receipt
+      receipt_type: amu_decision_receipt
       receipt_id: NDR-HS-20260814-002
       subject: 批判的思考から吟味への概念遷移
       sha256: b4e1c17e45d406ae882f696661d00bc472711720f5419e0d62f7bcb2995dbd88

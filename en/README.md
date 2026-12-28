@@ -1,6 +1,6 @@
 # Kanae（鼎）— Harmonious Subjectivism（調和的主観主義） v0.0.1
 
-**Author**: Neo · **Published by**: QuantumSync · **Version**: 0.0.1
+**Author**: Amu (編) · **Published by**: QuantumSync · **Version**: 0.0.1
 
 [日本語（原典）](../README.md) | [繁體中文](../zh-Hant/README.md) | **English**
 

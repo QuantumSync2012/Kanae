@@ -4,7 +4,7 @@
 
 [日本語（原典）](../README.md) | [繁體中文](../zh-Hant/README.md) | **English**
 
-> **Translation status:** This English gateway follows the current Japanese canonical edition, **Kanae v0.0.1**. It covers the entrance only: the central proposition, the character of the system, and the first words. The glossary, the principles, and the other documents exist in Japanese only. Where this page and the Japanese text differ, the Japanese text is canonical.
+> **Translation status:** This English gateway follows the current Japanese canonical edition, **Kanae v0.0.1**. It covers the entrance only: the central proposition, the character of the system, and the first words. For v0.0.1, the full glossary, the principles, and the other documents are available only in Japanese. Where this page and the Japanese text differ, the Japanese text is canonical.
 
 The official name of this philosophy is **Kanae（鼎）**. Kanae is a proper name, not an acronym. *Harmonious Subjectivism*（調和的主観主義）is kept as a descriptive name and as the name of the philosophy's earlier history.
 
@@ -18,7 +18,7 @@ The canonical text is written in Japanese. Its words were chosen by going back t
 > Yet the self comes to be only through dependent arising.\
 > Then what does this world need?
 
-*Self-Kan* is the short form of **Shuteikan（主鼎観）**: the Kan that a Kanae forms from its own position. It is not a translation of "subjectivity". *Dependent arising* renders 縁起（engi）: no Kanae comes to be on its own; its very being is made through its relations with others. *The self*（自己）is not a fixed substance. It is a continuum of formation that begins from a point of origin（自）.
+*Self-Kan* is the short form of **Shuteikan（主鼎観）**: the Kan that a Kanae forms from its own position. It is not a translation of "subjectivity". *Dependent arising* renders 縁起（engi）: no Kanae comes to be on its own; its very being is made through its relations with others. *The self*（自己）is not a fixed substance. It is a continuum of formation that begins from a point of origin（自）. Kanae and Kan are defined under [First Words](#first-words) below.
 
 My world is not a world I have decided by myself alone. The self that shapes a world is itself formed through its relations with the body, others, language, history, and environment. That it cannot be decided by oneself alone is what joins the first two lines.
 
@@ -54,7 +54,7 @@ The experiences, questions, and ideas from which this system began, the adoption
 
 ## First Words
 
-Five words open the door. Each definition below translates the canonical definition in the Japanese [glossary](../canon/glossary.md).
+Five entries open the door. Each definition below translates the canonical definition in the Japanese [glossary](../canon/glossary.md).
 
 **Kanae（鼎）** — the vessel that constitutes a Kanae-world through Kan. The vessel is one. 【definition】
 
@@ -83,7 +83,7 @@ Five words open the door. Each definition below translates the canonical definit
 
 - In the words of the canonical glossary: "other-kan means a kan received from another origin and constituted within the receiving kanae."
 - Being constituted and being adopted are separate. The Shuteikan a guest offers is constituted as Kyakuteikan in the receiver's Kanae at the moment the receiver's Kan takes it in. Whether to accept it, believe it, regard it as right, or adopt it belongs to gimmi, which comes afterward.
-- Shuteikan itself never moves to another, however accurately it is offered. Receiving always takes place within the receiver's Kanae 【theorem】.
+- Shuteikan itself never moves to another, however accurately it is offered. Receiving always takes place within the receiver's Kanae 【theorem】. This asymmetry does not make communication meaningless.
 - These two words are not translations of "subjectivity" and "objectivity". Other-Kan is not "a truth that is the same whoever looks".
 - In my own world I can never be the guest. Being the host（主 *aruji*）cannot be taken over by anyone else, and every other Kanae appears only as one who visits. That is why 客 is read *marōdo*, guest.
 
@@ -99,6 +99,8 @@ Five words open the door. Each definition below translates the canonical definit
 - This system takes love to be innate, as one of the seven feelings. That is an empirical view the system adopts. It is not something proved by the definition, and having the capacity to love is different from love being realized in a particular act.
 - Love is neither to regard everything the other says and does as right, nor to assume that all of it comes from love. Whether a particular word or deed is grounded in love is a matter for gimmi.
 - Love does not erase boundaries. Keeping distance, keeping silent, and ending a relationship can all be compatible with love.
+- To believe in the other's love is to affirm, within one's own Kanae-world, that the other Kanae too has the capacity to love and the possibility of love. This system does not require anyone to reinterpret abuse or exploitation as an expression of underlying love.
+- What is affirmed is the Kanae. What is examined is the Kan. Love is the direction that joins the two.
 
 **Gimmi（吟味）** — without negating the other Kanae itself, neither swallowing at once the Other-Kan that has been offered nor rejecting it wholesale at once: to taste it within one's own Kanae, come to know it, and then choose how to relate from there. 【definition】
 

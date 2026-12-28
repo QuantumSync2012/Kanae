@@ -7,7 +7,10 @@
 
 **日本語（原典）** | [繁體中文](zh-Hant/README.md) | [English](en/README.md)
 
-※現行の**日本語正本**はKanae v0.0.1である。英語版は、現行日本語版の入口（中心命題・本体系の性格・最初の語）に追随している。繁體中文版は、旧「調和的主観主義」v0.1.1の内容を保存しており、現行日本語版への翻訳追随は未了である。
+> **English readers:** start with the [English gateway](en/README.md).
+> **繁體中文讀者：**請從[繁體中文入口](zh-Hant/README.md)開始。
+
+※現行の**日本語正本**はKanae v0.0.1である。英語版と繁體中文版は、入口（中心命題・本体系の性格・最初の語）だけが現行日本語版に追随している。繁體中文版の入口以外の文書は、旧「調和的主観主義」v0.1.1の内容を保存しており、翻訳追随は未了である。
 
 正式名称は **Kanae（鼎）**、欧文表記は先頭のみ大文字の **Kanae** に統一する。「調和的主観主義」から名称を改めた哲学であり、Kanaeは頭字語ではなく固有名である。調和的主観主義／Harmonious Subjectivismは説明語・来歴名として保持する。[旧リポジトリ](https://github.com/QuantumSync2012/harmony-subjectivism)を保存し、本リポジトリにGit履歴と旧タグを引き継いだ。Kanae v0.0.1は新しい版系列の開始であり、旧v1.2.2以前の記録を置き換えない。変更内容は[CHANGELOG](CHANGELOG.md)に記す。
 
@@ -88,7 +91,7 @@
 | [research/kanji-map.md](research/kanji-map.md) | 漢字相関マップ — 白川静の字源claim×本体系（研究資料） |
 | [research/sources.md](research/sources.md) | 参考文献 |
 | [en/README.md](en/README.md) | English gateway（現行版の入口に追随。用語集・原理ほかは日本語のみ） |
-| [zh-Hant/README.md](zh-Hant/README.md) | 繁體中文（初回公開版のまま・追随未了） |
+| [zh-Hant/README.md](zh-Hant/README.md) | 繁體中文の入口（現行版の入口に追随。入口以外は初回公開版のまま・追随未了） |
 
 ## 正本
 

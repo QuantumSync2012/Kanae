@@ -26,6 +26,8 @@ As its response to the third line, Kanae seeks harmony among those who differ, w
 
 "My world" is not used as another name for the Kanae-world defined below. [Read the difference between "my world" and the Kanae-world](../guide/my-world.md) (in Japanese).
 
+> **About AGENTS.md:** [AGENTS.md](../AGENTS.md) contains a reading guide in Japanese. Some AI tools load it automatically, depending on your settings ([CLAUDE.md](../CLAUDE.md) only loads it). Anyone can open it. You can start here.
+
 ---
 
 ## The Character of the System
